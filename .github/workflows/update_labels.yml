@@ -1,0 +1,28 @@
+name: Update Labels
+
+on:
+  push:
+    branches:
+      - main
+  workflow_dispatch:
+
+jobs:
+  update-labels:
+    name: Update GitHub labels
+    runs-on: ubuntu-latest
+    steps:
+    - name: Checkout the branch
+      uses: actions/checkout@v5
+    - name: Set up Node.js
+      uses: actions/setup-node@v4
+      with:
+        node-version: 20
+    - name: Install dependencies
+      run: npm ci
+      working-directory: .github/workflows/scripts
+    - run: "node .github/workflows/scripts/deploy_labels.js .github/labels.jsonc"
+      env:
+        GITHUB_TOKEN:  ${{ secrets.GITHUB_TOKEN }}
+        GITHUB_REPOSITORY: ${{ github.repository }}
+
+

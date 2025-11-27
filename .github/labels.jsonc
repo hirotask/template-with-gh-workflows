@@ -1,0 +1,49 @@
+[
+  // color プロパティは下記のようなサイトから色を探すと便利です：
+  // https://pallet-pally.vercel.app/
+  {
+    "name": "bug",
+    "color": "d73a4a",
+    "description": "Something isn't working（バグ）"
+  },
+  {
+    "name": "enhancement",
+    "color": "a2eeef",
+    "description": "An enhancement of an existing feature（既存の機能の拡張）"
+  },
+  {
+    "name": "feature",
+    "color": "FBEE04",
+    "description": "New feature or request （新機能）"
+  },
+  {
+    "name": "help wanted",
+    "color": "008672",
+    "description": "Contributions welcome（手伝ってくださる方を歓迎します）"
+  },
+  {
+    "name": "chore",
+    "color": "BFD4F2",
+    "description": "Cleaning, deleting, refactoring（雑務）"
+  },
+  {
+    "name": "documentation",
+    "color": "0075ca",
+    "description": "Improvements or additions to documentation（ドキュメントの追加や改善）"
+  },
+  {
+    "name": "duplicate",
+    "color": "cfd3d7",
+    "description": "This issue or pull request already exists（重複）"
+  },
+  {
+    "name": "wontfix",
+    "color": "ffffff",
+    "description": "This will not be worked on（着手しない）"
+  },
+  {
+    "name": "dependencies(github-actions)",
+    "color": "313131",
+    "description": "Updates related to GitHub Actions and dependencies.（GitHub Actions の依存関係に関する更新）"
+  }
+]

@@ -1,0 +1,9 @@
+{
+  "name": "repository_workflow_scripts",
+  "type": "module",
+  "version": "1.0.0",
+  "description": "The automatic workflow scripts for this repository",
+  "dependencies": {
+    "octokit": "^4.0.0"
+  }
+}
